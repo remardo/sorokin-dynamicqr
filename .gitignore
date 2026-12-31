@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+.env
+*.png
+*.zip
+qa-results.json
+test-output/
+qa.cjs
