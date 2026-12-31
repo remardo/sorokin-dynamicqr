@@ -7,3 +7,6 @@ data/
 qa-results.json
 test-output/
 qa.cjs
+
+!public/blog/
+!public/blog/**

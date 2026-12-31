@@ -1,1 +1,21 @@
-{"name":"sorokin-dynamicqr","version":"1.0.0","private":true,"type":"module","scripts":{"build":"vite build","dev":"node server.js","start":"node server.js","test":"node --test test/*.test.js"},"dependencies":{"@fontsource/manrope":"^5.2.8","proper-lockfile":"^4.1.2","qrcode":"^1.5.4"},"devDependencies":{"vite":"^8.4.6"}}
+{
+  "name": "sorokin-dynamicqr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "prebuild": "node scripts/build-blog.mjs"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.2.8",
+    "proper-lockfile": "^4.1.2",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
